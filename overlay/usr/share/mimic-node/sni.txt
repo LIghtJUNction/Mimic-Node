@@ -1,6 +1,7 @@
 signin.aws.amazon.com
 code.visualstudio.com
 www.visualstudio.com
+www.skyscanner.net
 www.salesforce.com
 www.cloudflare.com
 www.microsoft.com
@@ -11,12 +12,10 @@ portal.azure.com
 www.shopify.com
 www.outlook.com
 www.dropbox.com
-copilot-stg.com
-chainid.network
+www.booking.com
 bitcoincore.org
 arabidopsis.org
 anythingllm.com
-alpinelinux.org
 yibaochina.com
 www.stripe.com
 www.reddit.com
@@ -37,14 +36,12 @@ speedtest.live
 speedmeter.dev
 speedcheck.dev
 speed-test.com
-sp.msp-ict.com
 shuziyimin.org
 rockylinux.org
 realvision.com
 postgresql.org
 polymarket.com
 physiology.org
-onionshare.org
 mytokenapi.com
 my-formosa.com
 minecraft.wiki
@@ -65,6 +62,7 @@ clashverge.dev
 clashparty.org
 chocolatey.org
 camerfirma.com
+buzzsprout.com
 blockchair.com
 blockchain.com
 blinkload.zone
@@ -99,10 +97,10 @@ neurology.org
 neoforged.net
 naturemag.org
 motopress.com
-megabitus.com
 maple.finance
 macrumors.com
 linuxmint.com
+linkmeter.net
 langchain.com
 joinsquad.com
 jfengtime.com
@@ -117,6 +115,7 @@ europepmc.org
 ebscohost.com
 digistyle.com
 craftifyx.com
+cordcloud.org
 coinglass.com
 coingecko.com
 coinalyze.net
@@ -160,7 +159,6 @@ magnific.com
 litecoin.org
 inquirer.net
 hashflow.com
-fteproxy.org
 factwire.org
 engadget.com
 dreamgen.com
@@ -172,8 +170,6 @@ context7.com
 coingate.com
 coindesk.com
 coinbase.com
-clashyun.com
-boldgrid.com
 bitstamp.net
 bitlayer.org
 bitfinex.com
@@ -183,11 +179,9 @@ akasha.world
 youtooz.com
 www.box.com
 wplace.live
-weblate.org
 warroom.org
 videojs.com
 uniswap.org
-tunsafe.com
 tribler.org
 termius.com
 stunnel.org
@@ -206,7 +200,6 @@ openssl.org
 onexray.com
 novelai.net
 motocms.com
-mobatek.net
 megaeth.com
 medrxiv.org
 mariadb.org
@@ -224,7 +217,6 @@ d-trust.net
 coredao.org
 copilot.com
 coinmap.org
-cloudwp.dev
 clojure.org
 clashmi.app
 civitai.com
@@ -241,6 +233,7 @@ uproxy.org
 socrec.org
 sis001.com
 ripple.com
+replit.com
 ramon.cash
 paxful.com
 parler.com
@@ -291,7 +284,6 @@ axios.com
 auth0.com
 atypi.org
 arxiv.org
-yale.edu
 v2ex.com
 ovid.com
 ooni.org
