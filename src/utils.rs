@@ -510,6 +510,26 @@ mod tests {
     }
 
     #[test]
+    fn native_key_validation_matches_rfc7748_public_key_vector() {
+        // RFC 7748 section 6.1, Alice's published test key, not a live secret.
+        let private: [u8; 32] =
+            hex::decode("77076d0a7318a57d3c16c17251b26645df4c2f87ebc0992ab177fba51db92c2a")
+                .unwrap()
+                .try_into()
+                .unwrap();
+        let expected: [u8; 32] =
+            hex::decode("8520f0098930a754748b7ddcb43ef75a0dbf3a0d26381af4eba4a98eaa9b4e6a")
+                .unwrap()
+                .try_into()
+                .unwrap();
+        assert_eq!(x25519(private, X25519_BASEPOINT_BYTES), expected);
+        assert!(valid_keypair(
+            &URL_SAFE_NO_PAD.encode(private),
+            &URL_SAFE_NO_PAD.encode(expected),
+        ));
+    }
+
+    #[test]
     fn native_reality_keys_are_url_safe_and_cryptographically_paired() {
         let (private, public) = native_keypair();
         assert_eq!(private.len(), 43);
