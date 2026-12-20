@@ -410,9 +410,12 @@ def smoke(binary: str, sing_box: str, openssl: str, directory: Path, rounds: int
     thread.start()
     try:
         with contextlib.ExitStack() as stack:
+            # REALITY mirrors the cover server's TLS handshake, including ALPN.
+            # A TLS-only fixture without ALPN rejects modern uTLS clients.
             handshake = stack.enter_context(background(
                 [openssl, "s_server", "-accept", f"127.0.0.1:{handshake_port}",
-                 "-cert", str(cert), "-key", str(key), "-tls1_3", "-groups", "X25519", "-www", "-quiet"],
+                 "-cert", str(cert), "-key", str(key), "-tls1_3", "-groups", "X25519",
+                 "-alpn", "h2,http/1.1", "-www", "-quiet"],
                 directory, env, "tls-handshake",
             ))
             wait_tcp(handshake, handshake_port)

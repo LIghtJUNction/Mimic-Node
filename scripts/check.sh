@@ -14,4 +14,8 @@ done
 python3 -m unittest discover -s scripts -p 'test_*.py'
 python3 -m unittest discover -s tests -p 'test_*.py'
 shellcheck install.sh scripts/check.sh scripts/install-skill.sh overlay/usr/bin/mimic-mount
-python3 scripts/smoke-test.py --binary "${CARGO_TARGET_DIR:-target}/debug/mimictl"
+# Cargo may configure target-dir through a user or workspace config instead
+# of CARGO_TARGET_DIR. Use Cargo's resolved path for the freshly built binary.
+target_dir=$(cargo metadata --locked --no-deps --format-version 1 |
+  python3 -c 'import json, sys; print(json.load(sys.stdin)["target_directory"])')
+python3 scripts/smoke-test.py --binary "$target_dir/debug/mimictl"
