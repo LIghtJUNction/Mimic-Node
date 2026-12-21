@@ -1,3 +1,10 @@
+# 0.2.1
+
+- Refresh the compatible Rust dependency graph, including TOML, Base64, if-addrs and dirs.
+- Migrate X25519 to version 3 and verify generated keys against the RFC 7748 public test vector.
+- Preserve Reality private-key decoding and improve test fixture ALPN negotiation.
+- Resolve the Cargo target directory before CLI smoke tests and refresh GitHub Actions pins.
+
 # 0.2.0
 
 - Restore compatibility with sing-box 1.14 and repair default, wizard, DNS, Hysteria2 and client configuration generation.

@@ -7,7 +7,7 @@
   <p><strong>在 Arch Linux 上部署和维护 sing-box 节点，不让软件包升级覆盖用户、密钥与配置。</strong></p>
   <p>VLESS + Reality · Hysteria2 · staged configuration · OverlayFS persistence</p>
 
-  [![Version](https://img.shields.io/badge/version-0.2.0-111111?style=flat-square)](Cargo.toml)
+  [![Version](https://img.shields.io/badge/version-0.2.1-111111?style=flat-square)](Cargo.toml)
   [![sing-box](https://img.shields.io/badge/sing--box-1.14%2B-111111?style=flat-square)](https://sing-box.sagernet.org/)
   [![Rust](https://img.shields.io/badge/Rust-1.88%2B-111111?style=flat-square&logo=rust)](Cargo.toml)
   [![License](https://img.shields.io/badge/license-GPL--3.0--or--later-111111?style=flat-square)](LICENSE)
