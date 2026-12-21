@@ -65,5 +65,14 @@ jobs:
           if ! gh release view "$RELEASE_TAG" >/dev/null 2>&1; then
             gh release create "$RELEASE_TAG" --verify-tag --title "Mimic-Node $RELEASE_TAG" --notes-file CHANGELOG.md --draft
           fi
-          gh release upload "$RELEASE_TAG" dist/*.tar.gz dist/SHA256SUMS --clobber
+          for file in dist/*.tar.gz dist/SHA256SUMS; do
+            asset=$(basename "$file")
+            expected="sha256:$(sha256sum "$file" | cut -d' ' -f1)"
+            actual=$(gh release view "$RELEASE_TAG" --json assets --jq ".assets[] | select(.name == \"${asset}\") | .digest // \"unknown\"")
+            if [[ -n "$actual" ]]; then
+              test "$actual" = "$expected" || { echo "Existing asset differs: $asset" >&2; exit 1; }
+            else
+              gh release upload "$RELEASE_TAG" "$file"
+            fi
+          done
           gh release edit "$RELEASE_TAG" --draft=false --latest

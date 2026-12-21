@@ -1,3 +1,9 @@
+# 0.2.2
+
+- Update if-addrs to 0.16.0, rand to 0.10.5, serde to 1.0.230, and Tokio to 1.54.2.
+- Validate the combined dependency updates with the real sing-box VLESS/Reality and Hysteria2 integration smoke tests.
+- Preserve existing release asset bytes on retries; do not overwrite a published build.
+
 # 0.2.1
 
 - Refresh the compatible Rust dependency graph, including TOML, Base64, if-addrs and dirs.
