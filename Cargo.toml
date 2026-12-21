@@ -30,7 +30,7 @@ colored = "3.0"
 hex = "0.4"
 x25519-dalek = "3"
 url = "2.5"
-if-addrs = "0.15"
+if-addrs = "0.16"
 dirs = "7"
 
 [features]
