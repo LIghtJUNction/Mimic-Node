@@ -43,6 +43,8 @@ TLS 目标可达、服务成功启动，都不等于任意地区的公网客户�
 
 ## 快速安装
 
+Arch Linux 使用 AUR 包 [mimic-node](https://aur.archlinux.org/packages/mimic-node)：
+
 ```bash
 paru -S mimic-node
 sudo systemctl enable --now mimic-node-mount.service
