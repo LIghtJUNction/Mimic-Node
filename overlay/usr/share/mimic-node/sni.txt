@@ -8,6 +8,7 @@ www.microsoft.com
 www.atlassian.com
 www.amazonaws.com
 swdist.apple.com
+portal.azure.com
 www.shopify.com
 www.outlook.com
 www.dropbox.com
